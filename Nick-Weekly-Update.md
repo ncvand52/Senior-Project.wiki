@@ -1,1 +1,1 @@
-Welcome to Nick Weekly Update wiki page!
+Welcome to the Nick Weekly Update wiki!
